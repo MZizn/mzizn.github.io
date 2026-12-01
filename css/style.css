@@ -669,6 +669,16 @@ figcaption{
   display: block;
 }
 
+/*--------------------------------------*/
+
+.__dimensions_badge_embed__ {
+    display: inline-block !important;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+/*--------------------------------------*/
+
 /* utility */
 
 .profile-area {
